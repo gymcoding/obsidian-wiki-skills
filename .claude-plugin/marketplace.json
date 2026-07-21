@@ -13,6 +13,8 @@
       "source": "./",
       "description": "학습 위키의 한살이를 5개 스킬로 담았습니다. 새 위키 뼈대 생성(wiki), URL·파일 반입 후 노트화(wiki-ingest), 대화 내용 저장(wiki-save), 노트만 근거로 질의 응답(wiki-query), 링크·프로퍼티·목차 정합성 점검(wiki-lint).",
       "version": "0.1.0",
+      "license": "MIT",
+      "homepage": "https://github.com/gymcoding/obsidian-wiki-skills",
       "keywords": ["obsidian", "wiki", "knowledge-base", "notes", "zettelkasten", "korean"],
       "category": "productivity",
       "tags": ["wiki", "notes", "knowledge-management", "obsidian"]

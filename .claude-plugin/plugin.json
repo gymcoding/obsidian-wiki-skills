@@ -6,5 +6,8 @@
     "name": "gymcoding",
     "email": "bruce.lean17@gmail.com"
   },
+  "license": "MIT",
+  "homepage": "https://github.com/gymcoding/obsidian-wiki-skills",
+  "repository": "https://github.com/gymcoding/obsidian-wiki-skills",
   "keywords": ["obsidian", "wiki", "knowledge-base", "notes", "korean"]
 }

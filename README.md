@@ -73,3 +73,7 @@ npm install -g defuddle-cli
 3. `wiki-query` 로 쌓인 노트에 질문한다
 4. 대화에서 얻은 통찰은 `wiki-save` 로 남긴다
 5. 가끔 `wiki-lint` 로 링크·프로퍼티 상태를 점검한다
+
+## 라이선스
+
+MIT — [LICENSE](LICENSE) 참고
