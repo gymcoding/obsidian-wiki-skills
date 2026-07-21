@@ -26,12 +26,18 @@ my-wiki/
 
 ## 설치
 
-```bash
-# 로컬 테스트
-claude --plugin-dir /path/to/obsidian-wiki-skills
+Claude Code에서 마켓플레이스를 추가한 뒤 설치합니다.
+
+```
+/plugin marketplace add gymcoding/obsidian-wiki-skills
+/plugin install obsidian-wiki-skills@obsidian-wiki-skills
 ```
 
-또는 마켓플레이스에 추가한 뒤 `/plugin` 으로 설치합니다.
+로컬에서 바로 테스트하려면:
+
+```bash
+claude --plugin-dir /path/to/obsidian-wiki-skills
+```
 
 ## 사용
 
