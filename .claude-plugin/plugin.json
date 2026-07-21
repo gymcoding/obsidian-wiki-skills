@@ -1,0 +1,10 @@
+{
+  "name": "obsidian-wiki-skills",
+  "version": "0.1.0",
+  "description": "raw·wiki 폴더 기반 학습 위키를 세우고, 자료를 반입하고, 저장·질의·점검하는 스킬 모음",
+  "author": {
+    "name": "gymcoding",
+    "email": "bruce.lean17@gmail.com"
+  },
+  "keywords": ["obsidian", "wiki", "knowledge-base", "notes", "korean"]
+}
